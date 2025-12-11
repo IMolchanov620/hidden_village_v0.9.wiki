@@ -83,5 +83,5 @@ Your ".env" file should resemble the one in the photo if you correctly copied an
 ![Screenshot 2023-11-10 114900](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/4e45e6f6-ac3a-4f10-9a86-c102bea17a7f)
 
 
-You have completed the firebase configuration!
+you're almost done configuring firebase!
 
