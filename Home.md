@@ -13,4 +13,5 @@ Welcome to the hidden_village_v0.9 wiki!
 * THV-O v0.4: https://github.com/JThoe26/hidden_village_v0.4
 * THV-O v0.5: https://github.com/T0rt13/hidden_village_v0.5
 * THV-O v0.6: https://github.com/PidgeonBrained/hidden_village_v0.6
-
+* THV-O v0.7: https://github.com/UW-MAGIC-lab/hidden_village_v0.7
+* THV-O v0.8: https://github.com/UW-MAGIC-lab/hidden_village_v0.8
