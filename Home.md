@@ -1,8 +1,8 @@
 Welcome to the hidden_village_v0.9 wiki!
 
 ## Step-by-Step Guides
-* [Firebase configuration](https://github.com/IMolchanov620/hidden_village_v0.9/wiki/Firebase-Configuration)
-* [Adding an authentication module](https://github.com/IMolchanov620/hidden_village_v0.9/wiki/Adding-an-authentication-module)
+1 - [Firebase configuration](https://github.com/IMolchanov620/hidden_village_v0.9/wiki/Firebase-Configuration)
+2 - [Adding an authentication module](https://github.com/IMolchanov620/hidden_village_v0.9/wiki/Adding-an-authentication-module)
 
 ## Previous Versions
 * THV: no github available
