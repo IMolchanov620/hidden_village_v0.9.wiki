@@ -2,7 +2,8 @@
 
 ### Step 1
 Open the Firebase project console. Select the "All products" icon on the left side of the screen. 
-![User Update 1](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/96042e57-8a32-48c7-a31f-1bcd42611fd9)
+![User Update 1](
+<img width="1627" height="809" alt="image" src="https://github.com/user-attachments/assets/75c7c3a6-c1f6-415a-82de-3a849f48c4ec" />)
 
 ### Step 2
 After entering "All products" scroll down until you see "Authentication" and select it. 
